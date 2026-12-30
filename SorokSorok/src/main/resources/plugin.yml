@@ -1,0 +1,14 @@
+name: SorokSorok
+version: 1.0.0
+main: my.soroksorok.SorokPlugin
+api-version: '1.20.5'
+description: Permainan Sorok-Sorok di Rumah Agam Misteri
+commands:
+  sorok:
+    description: Arahan Sorok-Sorok
+    usage: /sorok <join|leave|...>
+permissions:
+  sorok.play:
+    default: true
+  sorok.admin:
+    default: op

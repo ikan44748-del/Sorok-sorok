@@ -1,0 +1,7 @@
+game:
+  min-players: 3
+  max-players: 12
+  hide-seconds: 25
+  seek-seconds: 240
+build:
+  blocks-per-tick: 1500
